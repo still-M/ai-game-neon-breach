@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#04070d">
+    <meta
+      name="description"
+      content="霓虹裂隙：一款可以在浏览器中直接游玩的像素风俯视角 Roguelite 射击游戏。"
+    >
+    <title>霓虹裂隙 // NEON BREACH</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main id="app">
+      <div id="frame">
+        <canvas id="game" width="480" height="270" aria-label="霓虹裂隙游戏画面"></canvas>
+        <div class="screen-fx" aria-hidden="true"></div>
+        <section id="overlay" class="overlay" aria-live="polite"></section>
+      </div>
+      <p class="page-note">建议使用桌面浏览器与鼠标键盘游玩 · 进度仅保存在本机</p>
+    </main>
+    <noscript>需要启用 JavaScript 才能运行游戏。</noscript>
+    <script src="src/data.js"></script>
+    <script src="src/core.js"></script>
+    <script src="src/audio.js"></script>
+    <script src="src/render.js"></script>
+    <script src="src/game.js"></script>
+  </body>
+</html>
