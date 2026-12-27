@@ -2,6 +2,9 @@
 
 一款零依赖、可在桌面浏览器直接游玩的像素风俯视角 Roguelite 射击游戏。单竞技场、三重波次、随机三选一强化与三阶段 Boss 构成完整单局体验，全部美术和音频均由代码实时生成。
 
+- 在线游玩：<https://still-m.github.io/neon-breach/>
+- GitHub 仓库：<https://github.com/still-M/neon-breach>
+
 ## 玩法
 
 1. 从三把武器中选择初始装备。
